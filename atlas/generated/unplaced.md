@@ -11,6 +11,24 @@ New or unclassified public repositories. Placement requires editorial review.
 > This is a GitHub observation. Branch existence does not prove current work,
 > human acceptance, a successful deployment, or canonical status.
 
+## AfterLife
+
+[Repository](https://github.com/the-static-collective/AfterLife) · [Branches](https://github.com/the-static-collective/AfterLife/branches) · [Pull requests](https://github.com/the-static-collective/AfterLife/pulls)
+
+Default: `main` · other refs: 1 · open PRs: 1
+
+### Open pull requests
+
+| PR | Candidate title | Source → target | Updated (UTC) |
+| --- | --- | --- | --- |
+| [#1](https://github.com/the-static-collective/AfterLife/pull/1) | AFTERLIFE 001 — read-only forward compatibility inspector and Mojave specimen | `experiment/afterlife-001` → `main` | 2026-11-29 |
+
+### Retained nondefault branches
+
+| Ref | Git head | What is evidenced |
+| --- | --- | --- |
+| [experiment/afterlife-001](https://github.com/the-static-collective/AfterLife/tree/experiment/afterlife-001) | [e7ba275390](https://github.com/the-static-collective/AfterLife/commit/e7ba275390629feda7affda3b2f3b075046ba496) | [open PR #1](https://github.com/the-static-collective/AfterLife/pull/1) |
+
 ## CANNON
 
 [Repository](https://github.com/the-static-collective/CANNON) · [Branches](https://github.com/the-static-collective/CANNON/branches) · [Pull requests](https://github.com/the-static-collective/CANNON/pulls)
@@ -612,12 +630,13 @@ Default: `main` · other refs: 136 · open PRs: 124
 
 [Repository](https://github.com/the-static-collective/GRAFT) · [Branches](https://github.com/the-static-collective/GRAFT/branches) · [Pull requests](https://github.com/the-static-collective/GRAFT/pulls)
 
-Default: `main` · other refs: 53 · open PRs: 32
+Default: `main` · other refs: 54 · open PRs: 33
 
 ### Open pull requests
 
 | PR | Candidate title | Source → target | Updated (UTC) |
 | --- | --- | --- | --- |
+| [#36](https://github.com/the-static-collective/GRAFT/pull/36) | ORCHARD 001–005 — Traveling Encounter / First Blossom / Wandering Bee / Synesthesia / Sensory Nursery | `experiment/orchard-001-traveling-encounter` → `main` | 2026-11-28 |
 | [#35](https://github.com/the-static-collective/GRAFT/pull/35) | GRAFT MOTIF-RECIPROCAL-004 DRAFT — original native donor tested, still HELD | `graft/motif-reciprocal-004-held-candidate` → `main` | 2026-11-12 |
 | [#34](https://github.com/the-static-collective/GRAFT/pull/34) | GRAFT × native MOTIF CAPABILITY-020 — recognize when the algorithm needs a different memory representation | `graft/capability-020-structural-memory` → `graft/capability-019-constructive-primitive` | 2026-11-12 |
 | [#33](https://github.com/the-static-collective/GRAFT/pull/33) | GRAFT × native MOTIF CAPABILITY-019 — synthesize missing XOR method from NAND only, prove minimality and transfer | `graft/capability-019-nand-synthesis` → `graft/capability-018-missing-primitive` | 2026-11-12 |
@@ -656,6 +675,7 @@ Default: `main` · other refs: 53 · open PRs: 32
 | Ref | Git head | What is evidenced |
 | --- | --- | --- |
 | [experiment/graft-031-out-of-support-world-model](https://github.com/the-static-collective/GRAFT/tree/experiment/graft-031-out-of-support-world-model) | [8a4e85e2de](https://github.com/the-static-collective/GRAFT/commit/8a4e85e2de9bdfdf74cd5bebd95fbab7cf11ab36) | [open PR #27](https://github.com/the-static-collective/GRAFT/pull/27) |
+| [experiment/orchard-001-traveling-encounter](https://github.com/the-static-collective/GRAFT/tree/experiment/orchard-001-traveling-encounter) | [9cce7c060e](https://github.com/the-static-collective/GRAFT/commit/9cce7c060ea599d738a403ce5bdeea0b3731d266) | [open PR #36](https://github.com/the-static-collective/GRAFT/pull/36) |
 | [feature/commons-approved-feed-001](https://github.com/the-static-collective/GRAFT/tree/feature/commons-approved-feed-001) | [9f32b0e155](https://github.com/the-static-collective/GRAFT/commit/9f32b0e1551fe1e853b5f82ecd8f16d0d5ee3f6a) | [open PR #1](https://github.com/the-static-collective/GRAFT/pull/1) |
 | [graft/022-question-to-capability](https://github.com/the-static-collective/GRAFT/tree/graft/022-question-to-capability) | [8df897ac16](https://github.com/the-static-collective/GRAFT/commit/8df897ac161941fe90a68d52a3bc0ed1925b39bc) | [open PR #20](https://github.com/the-static-collective/GRAFT/pull/20) |
 | [graft/023-observation-composed-capability](https://github.com/the-static-collective/GRAFT/tree/graft/023-observation-composed-capability) | [9d02b83bc2](https://github.com/the-static-collective/GRAFT/commit/9d02b83bc259ee0eaa68d4e6da7b526d9afc8ee4) | [open PR #21](https://github.com/the-static-collective/GRAFT/pull/21) |
@@ -1181,12 +1201,20 @@ Default: `main` · other refs: 79 · open PRs: 47
 
 [Repository](https://github.com/the-static-collective/Jubilee-treasury) · [Branches](https://github.com/the-static-collective/Jubilee-treasury/branches) · [Pull requests](https://github.com/the-static-collective/Jubilee-treasury/pulls)
 
-Default: `main` · other refs: 56 · open PRs: 43
+Default: `main` · other refs: 64 · open PRs: 51
 
 ### Open pull requests
 
 | PR | Candidate title | Source → target | Updated (UTC) |
 | --- | --- | --- | --- |
+| [#70](https://github.com/the-static-collective/Jubilee-treasury/pull/70) | GOLD VEINS 001 — branch-native capability recovery across ten divisions | `incubator/fourfold-gold-veins-001` → `incubator/fourfold-field-atlas-002e` | 2026-11-29 |
+| [#69](https://github.com/the-static-collective/Jubilee-treasury/pull/69) | FIELD ATLAS-002E — complete repository census and reusable capability inventory | `incubator/fourfold-field-atlas-002e` → `incubator/fourfold-field-atlas-002d` | 2026-11-29 |
+| [#68](https://github.com/the-static-collective/Jubilee-treasury/pull/68) | FIELD ATLAS-002D — fourth repository excavation and institutional publishing | `incubator/fourfold-field-atlas-002d` → `incubator/fourfold-field-atlas-002c` | 2026-11-29 |
+| [#67](https://github.com/the-static-collective/Jubilee-treasury/pull/67) | FIELD ATLAS-002C — older organs and independent working branches | `incubator/fourfold-field-atlas-002c` → `incubator/fourfold-field-atlas-002b` | 2026-11-29 |
+| [#66](https://github.com/the-static-collective/Jubilee-treasury/pull/66) | FIELD ATLAS-002B — second 24-repository capability excavation | `incubator/fourfold-field-atlas-002b` → `incubator/fourfold-field-atlas-002` | 2026-11-29 |
+| [#65](https://github.com/the-static-collective/Jubilee-treasury/pull/65) | FIELD ATLAS-002 — bounded capability excavation and cross-field instruments | `incubator/fourfold-field-atlas-002` → `incubator/fourfold-field-atlas-001` | 2026-11-29 |
+| [#64](https://github.com/the-static-collective/Jubilee-treasury/pull/64) | FOURFOLD FIELD ATLAS 001 — living opportunity register + PALIMPSEST reference specimen | `incubator/fourfold-field-atlas-001` → `incubator/fourfold-001` | 2026-11-29 |
+| [#63](https://github.com/the-static-collective/Jubilee-treasury/pull/63) | FOURFOLD-001 — seek, share, serve, sell | `incubator/fourfold-001` → `main` | 2026-11-29 |
 | [#50](https://github.com/the-static-collective/Jubilee-treasury/pull/50) | CONCORD 003 — Living Capability Field | `experiment/concord-live-003-living-capability-field` → `experiment/concord-live-002-generative-cooperation` | 2026-11-25 |
 | [#48](https://github.com/the-static-collective/Jubilee-treasury/pull/48) | MOONCRATER 001–010 — Common Harvest through THE FEAST | `experiment/mooncrater-001-common-harvest` → `main` | 2026-11-24 |
 | [#47](https://github.com/the-static-collective/Jubilee-treasury/pull/47) | Jubilee CAPABILITY-020 — independently verify a change of memory representation rather than just another primitive | `experiment/penny-puddle-020-structural-memory` → `experiment/penny-puddle-019-constructive-primitive` | 2026-11-12 |
@@ -1286,6 +1314,14 @@ Default: `main` · other refs: 56 · open PRs: 43
 | [experiment/regenerative-cad-handoff-010](https://github.com/the-static-collective/Jubilee-treasury/tree/experiment/regenerative-cad-handoff-010) | [00a3e0a1d5](https://github.com/the-static-collective/Jubilee-treasury/commit/00a3e0a1d522b4bd8021a46ecde9b2db27698441) | [open PR #16](https://github.com/the-static-collective/Jubilee-treasury/pull/16) |
 | [experiment/regenerative-capacity-static-os-009](https://github.com/the-static-collective/Jubilee-treasury/tree/experiment/regenerative-capacity-static-os-009) | [e3783ed8a9](https://github.com/the-static-collective/Jubilee-treasury/commit/e3783ed8a9a0c5ac731b9b560aea662bacd75bd9) | [open PR #14](https://github.com/the-static-collective/Jubilee-treasury/pull/14) |
 | [experiment/universal-door-registry-012](https://github.com/the-static-collective/Jubilee-treasury/tree/experiment/universal-door-registry-012) | [32ba988090](https://github.com/the-static-collective/Jubilee-treasury/commit/32ba9880902ce72510bbf8f49e423957d009889c) | [open PR #12](https://github.com/the-static-collective/Jubilee-treasury/pull/12) |
+| [incubator/fourfold-001](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-001) | [9cae3d18c8](https://github.com/the-static-collective/Jubilee-treasury/commit/9cae3d18c8f7e749e0c316757be64bb987d4e6d6) | [open PR #63](https://github.com/the-static-collective/Jubilee-treasury/pull/63) |
+| [incubator/fourfold-field-atlas-001](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-001) | [67a0f2d972](https://github.com/the-static-collective/Jubilee-treasury/commit/67a0f2d972ca68666bf0c655844fae7ff9d299f3) | [open PR #64](https://github.com/the-static-collective/Jubilee-treasury/pull/64) |
+| [incubator/fourfold-field-atlas-002](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-002) | [8034d563fe](https://github.com/the-static-collective/Jubilee-treasury/commit/8034d563fe943d1e113eb485e6b837686e897c3a) | [open PR #65](https://github.com/the-static-collective/Jubilee-treasury/pull/65) |
+| [incubator/fourfold-field-atlas-002b](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-002b) | [54464617d3](https://github.com/the-static-collective/Jubilee-treasury/commit/54464617d38bcccd5a27d1e373ba6b7938752a93) | [open PR #66](https://github.com/the-static-collective/Jubilee-treasury/pull/66) |
+| [incubator/fourfold-field-atlas-002c](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-002c) | [9d30224a9c](https://github.com/the-static-collective/Jubilee-treasury/commit/9d30224a9c00804e4b41b4be01edf59597b240da) | [open PR #67](https://github.com/the-static-collective/Jubilee-treasury/pull/67) |
+| [incubator/fourfold-field-atlas-002d](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-002d) | [3bbe987e7b](https://github.com/the-static-collective/Jubilee-treasury/commit/3bbe987e7b9f4e69a32d6d25874e371898f1da2a) | [open PR #68](https://github.com/the-static-collective/Jubilee-treasury/pull/68) |
+| [incubator/fourfold-field-atlas-002e](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-field-atlas-002e) | [be92cbaf95](https://github.com/the-static-collective/Jubilee-treasury/commit/be92cbaf95397f5c9a0dd5baf01aad7f968c8a48) | [open PR #69](https://github.com/the-static-collective/Jubilee-treasury/pull/69) |
+| [incubator/fourfold-gold-veins-001](https://github.com/the-static-collective/Jubilee-treasury/tree/incubator/fourfold-gold-veins-001) | [59e3a5b652](https://github.com/the-static-collective/Jubilee-treasury/commit/59e3a5b652cea579bb4fd753e423222635531025) | [open PR #70](https://github.com/the-static-collective/Jubilee-treasury/pull/70) |
 | [integration/inte-great-002-workbench](https://github.com/the-static-collective/Jubilee-treasury/tree/integration/inte-great-002-workbench) | [e8211b9cbc](https://github.com/the-static-collective/Jubilee-treasury/commit/e8211b9cbccec2ca27d6855cc560a053cd41ffdd) | Retained ref; disposition unverified |
 | [integration/inte-great-003-living-grammar](https://github.com/the-static-collective/Jubilee-treasury/tree/integration/inte-great-003-living-grammar) | [bdb8bc4691](https://github.com/the-static-collective/Jubilee-treasury/commit/bdb8bc4691dbd42ab301ba7e7956a2be2ebb712b) | Retained ref; disposition unverified |
 | [integration/inte-great-004-growing-grammar](https://github.com/the-static-collective/Jubilee-treasury/tree/integration/inte-great-004-growing-grammar) | [19760a2c74](https://github.com/the-static-collective/Jubilee-treasury/commit/19760a2c74637ab8d6f9ea6506879002797a4b47) | Retained ref; disposition unverified |
@@ -1436,12 +1472,13 @@ Default: `main` · other refs: 0 · open PRs: 0
 
 [Repository](https://github.com/the-static-collective/MOTIF) · [Branches](https://github.com/the-static-collective/MOTIF/branches) · [Pull requests](https://github.com/the-static-collective/MOTIF/pulls)
 
-Default: `main` · other refs: 336 · open PRs: 315
+Default: `main` · other refs: 337 · open PRs: 316
 
 ### Open pull requests
 
 | PR | Candidate title | Source → target | Updated (UTC) |
 | --- | --- | --- | --- |
+| [#333](https://github.com/the-static-collective/MOTIF/pull/333) | BRANCH GARDEN 001 — recover native RING and navigate 338 MOTIF refs | `navigation/gold-vein-001-branch-garden` → `experiment/cartridge-ring-003-hypergraph-affordance-router` | 2026-11-29 |
 | [#332](https://github.com/the-static-collective/MOTIF/pull/332) | PHI SHARK 001 — reversible Lucas inheritance and matched controls | `experiment/phi-shark-lucas-001-20261126` → `main` | 2026-11-26 |
 | [#329](https://github.com/the-static-collective/MOTIF/pull/329) | TOURNAMENT 003 — run original unmerged method against adverse transfer controls; retain HELD receipt | `experiment/method-tournament-003-held-cartridge-transfer` → `feature/reason-spine-002-evidence-council` | 2026-11-13 |
 | [#328](https://github.com/the-static-collective/MOTIF/pull/328) | SOURCE COUNCIL 002 — select unmerged experiments using original evidence, not branch names | `feature/reason-spine-002-evidence-council` → `main` | 2026-11-13 |
@@ -2053,6 +2090,7 @@ Default: `main` · other refs: 336 · open PRs: 315
 | [integration/motif-mcp-oauth-hookup-001](https://github.com/the-static-collective/MOTIF/tree/integration/motif-mcp-oauth-hookup-001) | [8fa7227cb2](https://github.com/the-static-collective/MOTIF/commit/8fa7227cb2771b82e6638fd33e77f098d7cf7ef2) | [open PR #243](https://github.com/the-static-collective/MOTIF/pull/243) |
 | [integration/motif-native-spine-readonly-mcp-20261115](https://github.com/the-static-collective/MOTIF/tree/integration/motif-native-spine-readonly-mcp-20261115) | [524b6d6aa4](https://github.com/the-static-collective/MOTIF/commit/524b6d6aa412602b540d68a51671d6df5f93a0db) | Retained ref; disposition unverified |
 | [integration/motif-phone-chatgpt-bridge-001](https://github.com/the-static-collective/MOTIF/tree/integration/motif-phone-chatgpt-bridge-001) | [073561cd69](https://github.com/the-static-collective/MOTIF/commit/073561cd699d64170676b566c8963004d6976d5c) | [open PR #242](https://github.com/the-static-collective/MOTIF/pull/242) |
+| [navigation/gold-vein-001-branch-garden](https://github.com/the-static-collective/MOTIF/tree/navigation/gold-vein-001-branch-garden) | [d2abb6966f](https://github.com/the-static-collective/MOTIF/commit/d2abb6966f58510df566fa4ea131ac0957c2a426) | [open PR #333](https://github.com/the-static-collective/MOTIF/pull/333) |
 | [plan/thought-fields-full-stack-20261106](https://github.com/the-static-collective/MOTIF/tree/plan/thought-fields-full-stack-20261106) | [c08117b28d](https://github.com/the-static-collective/MOTIF/commit/c08117b28dda5518e9c2aad34b8ab4a28eba2d13) | [open PR #112](https://github.com/the-static-collective/MOTIF/pull/112) |
 | [research/003-affordance-frontier](https://github.com/the-static-collective/MOTIF/tree/research/003-affordance-frontier) | [1577ed3021](https://github.com/the-static-collective/MOTIF/commit/1577ed30213c0c4b20d1c99ed5b5d079621ba907) | Retained ref; disposition unverified |
 | [research/004-causal-scars](https://github.com/the-static-collective/MOTIF/tree/research/004-causal-scars) | [643cad8ada](https://github.com/the-static-collective/MOTIF/commit/643cad8ada3719303c22901a04b006a49ceab0bd) | Retained ref; disposition unverified |
@@ -2118,12 +2156,14 @@ Default: `main` · other refs: 4 · open PRs: 0
 
 [Repository](https://github.com/the-static-collective/planZ) · [Branches](https://github.com/the-static-collective/planZ/branches) · [Pull requests](https://github.com/the-static-collective/planZ/pulls)
 
-Default: `main` · other refs: 36 · open PRs: 33
+Default: `main` · other refs: 38 · open PRs: 35
 
 ### Open pull requests
 
 | PR | Candidate title | Source → target | Updated (UTC) |
 | --- | --- | --- | --- |
+| [#51](https://github.com/the-static-collective/planZ/pull/51) | HEARTH 002 — The Empty Chair: cold continuation without inherited authority | `experiment/hearth-002-empty-chair` → `experiment/hearth-001-circulation` | 2026-11-28 |
+| [#50](https://github.com/the-static-collective/planZ/pull/50) | HEARTH 001 — first community circulation field rehearsal | `experiment/hearth-001-circulation` → `experiment/caravan-genesis-node-alive-007` | 2026-11-28 |
 | [#49](https://github.com/the-static-collective/planZ/pull/49) | CARAVAN 007 — NODE ALIVE: land Genesis and physical field runbook | `experiment/caravan-genesis-node-alive-007` → `main` | 2026-11-27 |
 | [#45](https://github.com/the-static-collective/planZ/pull/45) | planZ-023 — Classical source-observation planning and feedback replanning | `research/023-observation-replanning` → `research/022-question-to-plan` | 2026-11-05 |
 | [#44](https://github.com/the-static-collective/planZ/pull/44) | planZ-022 — Optimize a new question into a held classical inquiry plan | `research/022-question-to-plan` → `research/motif021-classical-plan` | 2026-11-05 |
@@ -2171,6 +2211,8 @@ Default: `main` · other refs: 36 · open PRs: 33
 | [experiment/culture-return-005](https://github.com/the-static-collective/planZ/tree/experiment/culture-return-005) | [ca050aeb94](https://github.com/the-static-collective/planZ/commit/ca050aeb94dfe73a719513cb5cb8dad58ab2783a) | [open PR #35](https://github.com/the-static-collective/planZ/pull/35) |
 | [experiment/fatherhand-grant-chain-residue-001](https://github.com/the-static-collective/planZ/tree/experiment/fatherhand-grant-chain-residue-001) | [e8111fdb64](https://github.com/the-static-collective/planZ/commit/e8111fdb64c5587b33aece0fed639ed3d03375ac) | [open PR #10](https://github.com/the-static-collective/planZ/pull/10) |
 | [experiment/heart-001-fatherhand-combinatrix](https://github.com/the-static-collective/planZ/tree/experiment/heart-001-fatherhand-combinatrix) | [bc0ae32e0a](https://github.com/the-static-collective/planZ/commit/bc0ae32e0abb22cda53cc197acd6d14429fee6fa) | [open PR #9](https://github.com/the-static-collective/planZ/pull/9) |
+| [experiment/hearth-001-circulation](https://github.com/the-static-collective/planZ/tree/experiment/hearth-001-circulation) | [2aae4395d3](https://github.com/the-static-collective/planZ/commit/2aae4395d3299b25a2574c8914d9da5f9cf6029a) | [open PR #50](https://github.com/the-static-collective/planZ/pull/50) |
+| [experiment/hearth-002-empty-chair](https://github.com/the-static-collective/planZ/tree/experiment/hearth-002-empty-chair) | [072fe4166e](https://github.com/the-static-collective/planZ/commit/072fe4166e155f1aaecc14acc25962d374de4c4d) | [open PR #51](https://github.com/the-static-collective/planZ/pull/51) |
 | [experiment/minute-mail-plan-001](https://github.com/the-static-collective/planZ/tree/experiment/minute-mail-plan-001) | [d7eb38b90f](https://github.com/the-static-collective/planZ/commit/d7eb38b90f7794ad2570644522f3da687f42cb0d) | [open PR #41](https://github.com/the-static-collective/planZ/pull/41) |
 | [experiment/nested-seven-planning-cycle-003](https://github.com/the-static-collective/planZ/tree/experiment/nested-seven-planning-cycle-003) | [336e03879f](https://github.com/the-static-collective/planZ/commit/336e03879fc230fcc3bea4b13c78f0f4919d13a0) | [open PR #38](https://github.com/the-static-collective/planZ/pull/38) |
 | [experiment/production-return-001](https://github.com/the-static-collective/planZ/tree/experiment/production-return-001) | [aac8349ee9](https://github.com/the-static-collective/planZ/commit/aac8349ee9be9cdbeae37f15fe13de7405ff11fd) | [open PR #40](https://github.com/the-static-collective/planZ/pull/40) |
@@ -2765,13 +2807,20 @@ Default: `main` · other refs: 15 · open PRs: 14
 
 [Repository](https://github.com/the-static-collective/trust) · [Branches](https://github.com/the-static-collective/trust/branches) · [Pull requests](https://github.com/the-static-collective/trust/pulls)
 
-Default: `main` · other refs: 1 · open PRs: 0
+Default: `main` · other refs: 2 · open PRs: 1
+
+### Open pull requests
+
+| PR | Candidate title | Source → target | Updated (UTC) |
+| --- | --- | --- | --- |
+| [#2](https://github.com/the-static-collective/trust/pull/2) | MADDlib — Constitution through SYNAXIS × PORTICO 027 | `build/maddlib-constitution-001` → `main` | 2026-11-29 |
 
 ### Retained nondefault branches
 
 | Ref | Git head | What is evidenced |
 | --- | --- | --- |
 | [build/genesis-native-0.1.0](https://github.com/the-static-collective/trust/tree/build/genesis-native-0.1.0) | [cdb71ba748](https://github.com/the-static-collective/trust/commit/cdb71ba748a85d460e5b9c39228942a817b3fa38) | Retained ref; disposition unverified |
+| [build/maddlib-constitution-001](https://github.com/the-static-collective/trust/tree/build/maddlib-constitution-001) | [09945d887d](https://github.com/the-static-collective/trust/commit/09945d887d7e5c493d050f97f1655fc06fe8c5b7) | [open PR #2](https://github.com/the-static-collective/trust/pull/2) |
 
 ## vidmage
 

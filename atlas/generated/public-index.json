@@ -218,6 +218,34 @@
       ]
     },
     {
+      "name": "AfterLife",
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false,
+      "branches": [
+        {
+          "name": "experiment/afterlife-001",
+          "sha": "e7ba275390629feda7affda3b2f3b075046ba496"
+        },
+        {
+          "name": "main",
+          "sha": "984e94ceff1463aae831fa38ea824be3d560cfaf"
+        }
+      ],
+      "open_prs": [
+        {
+          "number": 1,
+          "title": "AFTERLIFE 001 — read-only forward compatibility inspector and Mojave specimen",
+          "head_branch": "experiment/afterlife-001",
+          "head_sha": "e7ba275390629feda7affda3b2f3b075046ba496",
+          "head_repo": "the-static-collective/AfterLife",
+          "base_branch": "main",
+          "updated_at": "2026-11-29T03:33:55Z",
+          "url": "https://github.com/the-static-collective/AfterLife/pull/1"
+        }
+      ]
+    },
+    {
       "name": "ALEX.2",
       "visibility": "public",
       "default_branch": "main",
@@ -7173,6 +7201,10 @@
           "sha": "8a4e85e2de9bdfdf74cd5bebd95fbab7cf11ab36"
         },
         {
+          "name": "experiment/orchard-001-traveling-encounter",
+          "sha": "9cce7c060ea599d738a403ce5bdeea0b3731d266"
+        },
+        {
           "name": "feature/commons-approved-feed-001",
           "sha": "9f32b0e1551fe1e853b5f82ecd8f16d0d5ee3f6a"
         },
@@ -7386,6 +7418,16 @@
         }
       ],
       "open_prs": [
+        {
+          "number": 36,
+          "title": "ORCHARD 001–005 — Traveling Encounter / First Blossom / Wandering Bee / Synesthesia / Sensory Nursery",
+          "head_branch": "experiment/orchard-001-traveling-encounter",
+          "head_sha": "9cce7c060ea599d738a403ce5bdeea0b3731d266",
+          "head_repo": "the-static-collective/GRAFT",
+          "base_branch": "main",
+          "updated_at": "2026-11-28T18:23:09Z",
+          "url": "https://github.com/the-static-collective/GRAFT/pull/36"
+        },
         {
           "number": 35,
           "title": "GRAFT MOTIF-RECIPROCAL-004 DRAFT — original native donor tested, still HELD",
@@ -8826,7 +8868,7 @@
         },
         {
           "name": "main",
-          "sha": "3f244e53341b7efc7fcf7bd28cd2b6eda3a90e5c"
+          "sha": "6e65eea89e0cc76cc7e4d963b1744910fcc36db3"
         },
         {
           "name": "preview/radio-and-records-season-two",
@@ -9746,7 +9788,7 @@
         },
         {
           "name": "main",
-          "sha": "5133ad97029d28f4710c1935832f3cf66918effa"
+          "sha": "42624cbdd84c5358545916e3d8be195a5e9216a3"
         },
         {
           "name": "ops/post-office-inbound-proof-outbound-handoff-002",
@@ -10571,6 +10613,38 @@
           "sha": "32ba9880902ce72510bbf8f49e423957d009889c"
         },
         {
+          "name": "incubator/fourfold-001",
+          "sha": "9cae3d18c8f7e749e0c316757be64bb987d4e6d6"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-001",
+          "sha": "67a0f2d972ca68666bf0c655844fae7ff9d299f3"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-002",
+          "sha": "8034d563fe943d1e113eb485e6b837686e897c3a"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-002b",
+          "sha": "54464617d38bcccd5a27d1e373ba6b7938752a93"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-002c",
+          "sha": "9d30224a9c00804e4b41b4be01edf59597b240da"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-002d",
+          "sha": "3bbe987e7b9f4e69a32d6d25874e371898f1da2a"
+        },
+        {
+          "name": "incubator/fourfold-field-atlas-002e",
+          "sha": "be92cbaf95397f5c9a0dd5baf01aad7f968c8a48"
+        },
+        {
+          "name": "incubator/fourfold-gold-veins-001",
+          "sha": "59e3a5b652cea579bb4fd753e423222635531025"
+        },
+        {
           "name": "integration/inte-great-002-workbench",
           "sha": "e8211b9cbccec2ca27d6855cc560a053cd41ffdd"
         },
@@ -10596,6 +10670,86 @@
         }
       ],
       "open_prs": [
+        {
+          "number": 70,
+          "title": "GOLD VEINS 001 — branch-native capability recovery across ten divisions",
+          "head_branch": "incubator/fourfold-gold-veins-001",
+          "head_sha": "59e3a5b652cea579bb4fd753e423222635531025",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-002e",
+          "updated_at": "2026-11-29T05:10:23Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/70"
+        },
+        {
+          "number": 69,
+          "title": "FIELD ATLAS-002E — complete repository census and reusable capability inventory",
+          "head_branch": "incubator/fourfold-field-atlas-002e",
+          "head_sha": "be92cbaf95397f5c9a0dd5baf01aad7f968c8a48",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-002d",
+          "updated_at": "2026-11-29T05:08:05Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/69"
+        },
+        {
+          "number": 68,
+          "title": "FIELD ATLAS-002D — fourth repository excavation and institutional publishing",
+          "head_branch": "incubator/fourfold-field-atlas-002d",
+          "head_sha": "3bbe987e7b9f4e69a32d6d25874e371898f1da2a",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-002c",
+          "updated_at": "2026-11-29T04:54:02Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/68"
+        },
+        {
+          "number": 67,
+          "title": "FIELD ATLAS-002C — older organs and independent working branches",
+          "head_branch": "incubator/fourfold-field-atlas-002c",
+          "head_sha": "9d30224a9c00804e4b41b4be01edf59597b240da",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-002b",
+          "updated_at": "2026-11-29T04:46:36Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/67"
+        },
+        {
+          "number": 66,
+          "title": "FIELD ATLAS-002B — second 24-repository capability excavation",
+          "head_branch": "incubator/fourfold-field-atlas-002b",
+          "head_sha": "54464617d38bcccd5a27d1e373ba6b7938752a93",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-002",
+          "updated_at": "2026-11-29T04:41:36Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/66"
+        },
+        {
+          "number": 65,
+          "title": "FIELD ATLAS-002 — bounded capability excavation and cross-field instruments",
+          "head_branch": "incubator/fourfold-field-atlas-002",
+          "head_sha": "8034d563fe943d1e113eb485e6b837686e897c3a",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-field-atlas-001",
+          "updated_at": "2026-11-29T04:34:36Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/65"
+        },
+        {
+          "number": 64,
+          "title": "FOURFOLD FIELD ATLAS 001 — living opportunity register + PALIMPSEST reference specimen",
+          "head_branch": "incubator/fourfold-field-atlas-001",
+          "head_sha": "67a0f2d972ca68666bf0c655844fae7ff9d299f3",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "incubator/fourfold-001",
+          "updated_at": "2026-11-29T04:25:22Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/64"
+        },
+        {
+          "number": 63,
+          "title": "FOURFOLD-001 — seek, share, serve, sell",
+          "head_branch": "incubator/fourfold-001",
+          "head_sha": "9cae3d18c8f7e749e0c316757be64bb987d4e6d6",
+          "head_repo": "the-static-collective/Jubilee-treasury",
+          "base_branch": "main",
+          "updated_at": "2026-11-29T03:59:53Z",
+          "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/63"
+        },
         {
           "number": 50,
           "title": "CONCORD 003 — Living Capability Field",
@@ -13240,6 +13394,10 @@
           "sha": "db4c17cfac407e3cefa20fc9fee101449b05bcc4"
         },
         {
+          "name": "navigation/gold-vein-001-branch-garden",
+          "sha": "d2abb6966f58510df566fa4ea131ac0957c2a426"
+        },
+        {
           "name": "plan/thought-fields-full-stack-20261106",
           "sha": "c08117b28dda5518e9c2aad34b8ab4a28eba2d13"
         },
@@ -13421,6 +13579,16 @@
         }
       ],
       "open_prs": [
+        {
+          "number": 333,
+          "title": "BRANCH GARDEN 001 — recover native RING and navigate 338 MOTIF refs",
+          "head_branch": "navigation/gold-vein-001-branch-garden",
+          "head_sha": "d2abb6966f58510df566fa4ea131ac0957c2a426",
+          "head_repo": "the-static-collective/MOTIF",
+          "base_branch": "experiment/cartridge-ring-003-hypergraph-affordance-router",
+          "updated_at": "2026-11-29T05:45:19Z",
+          "url": "https://github.com/the-static-collective/MOTIF/pull/333"
+        },
         {
           "number": 332,
           "title": "PHI SHARK 001 — reversible Lucas inheritance and matched controls",
@@ -17153,6 +17321,14 @@
           "sha": "bc0ae32e0abb22cda53cc197acd6d14429fee6fa"
         },
         {
+          "name": "experiment/hearth-001-circulation",
+          "sha": "2aae4395d3299b25a2574c8914d9da5f9cf6029a"
+        },
+        {
+          "name": "experiment/hearth-002-empty-chair",
+          "sha": "072fe4166e155f1aaecc14acc25962d374de4c4d"
+        },
+        {
           "name": "experiment/minute-mail-plan-001",
           "sha": "d7eb38b90f7794ad2570644522f3da687f42cb0d"
         },
@@ -17266,6 +17442,26 @@
         }
       ],
       "open_prs": [
+        {
+          "number": 51,
+          "title": "HEARTH 002 — The Empty Chair: cold continuation without inherited authority",
+          "head_branch": "experiment/hearth-002-empty-chair",
+          "head_sha": "072fe4166e155f1aaecc14acc25962d374de4c4d",
+          "head_repo": "the-static-collective/planZ",
+          "base_branch": "experiment/hearth-001-circulation",
+          "updated_at": "2026-11-28T19:21:34Z",
+          "url": "https://github.com/the-static-collective/planZ/pull/51"
+        },
+        {
+          "number": 50,
+          "title": "HEARTH 001 — first community circulation field rehearsal",
+          "head_branch": "experiment/hearth-001-circulation",
+          "head_sha": "2aae4395d3299b25a2574c8914d9da5f9cf6029a",
+          "head_repo": "the-static-collective/planZ",
+          "base_branch": "experiment/caravan-genesis-node-alive-007",
+          "updated_at": "2026-11-28T19:16:56Z",
+          "url": "https://github.com/the-static-collective/planZ/pull/50"
+        },
         {
           "number": 49,
           "title": "CARAVAN 007 — NODE ALIVE: land Genesis and physical field runbook",
@@ -20925,6 +21121,14 @@
           "sha": "d9dc4d94ee5aac4c2262a52c51caf322069ba92a"
         },
         {
+          "name": "experiment/field-kit-001",
+          "sha": "55fea664de4761a86d501375846bf8980aaef60e"
+        },
+        {
+          "name": "experiment/field-kit-002",
+          "sha": "daf88b5658e6cd346dfcdef63222ec4d48affb08"
+        },
+        {
           "name": "experiment/kinship-jubilee-neighbor-door-006",
           "sha": "3784e39268e3294d87dbcf646f85b8c2b7f0c99a"
         },
@@ -21006,6 +21210,26 @@
         }
       ],
       "open_prs": [
+        {
+          "number": 45,
+          "title": "FIELD KIT 002 — converge portable media instruments + local operator desk",
+          "head_branch": "experiment/field-kit-002",
+          "head_sha": "daf88b5658e6cd346dfcdef63222ec4d48affb08",
+          "head_repo": "the-static-collective/static-live",
+          "base_branch": "experiment/field-kit-001",
+          "updated_at": "2026-11-29T01:38:08Z",
+          "url": "https://github.com/the-static-collective/static-live/pull/45"
+        },
+        {
+          "number": 44,
+          "title": "FIELD KIT 001 — pinned portable installer, launcher and media handoff",
+          "head_branch": "experiment/field-kit-001",
+          "head_sha": "55fea664de4761a86d501375846bf8980aaef60e",
+          "head_repo": "the-static-collective/static-live",
+          "base_branch": "main",
+          "updated_at": "2026-11-29T01:32:17Z",
+          "url": "https://github.com/the-static-collective/static-live/pull/44"
+        },
         {
           "number": 43,
           "title": "CHURCH COMMONS 005 — two-laptop SSH field kit for independently hosted signed lyrics",
@@ -27931,11 +28155,26 @@
           "sha": "cdb71ba748a85d460e5b9c39228942a817b3fa38"
         },
         {
+          "name": "build/maddlib-constitution-001",
+          "sha": "09945d887d7e5c493d050f97f1655fc06fe8c5b7"
+        },
+        {
           "name": "main",
           "sha": "4badf5218a526b857fa72cb33f9f258ff5e13bbd"
         }
       ],
-      "open_prs": []
+      "open_prs": [
+        {
+          "number": 2,
+          "title": "MADDlib — Constitution through SYNAXIS × PORTICO 027",
+          "head_branch": "build/maddlib-constitution-001",
+          "head_sha": "09945d887d7e5c493d050f97f1655fc06fe8c5b7",
+          "head_repo": "the-static-collective/trust",
+          "base_branch": "main",
+          "updated_at": "2026-11-29T14:13:41Z",
+          "url": "https://github.com/the-static-collective/trust/pull/2"
+        }
+      ]
     },
     {
       "name": "unfolding-ledger",
@@ -31258,7 +31497,7 @@
         },
         {
           "name": "main",
-          "sha": "f1bd4aecd41c0b1f2669988fc1f96b193eb41188"
+          "sha": "f1b8758e717d85f2d8874dbd4cd8d20924f17ede"
         },
         {
           "name": "pattern/consequence-sequence-001",
@@ -31829,5 +32068,5 @@
       ]
     }
   ],
-  "captured_at": "2026-11-28T16:10:13+00:00"
+  "captured_at": "2026-11-29T16:14:42+00:00"
 }

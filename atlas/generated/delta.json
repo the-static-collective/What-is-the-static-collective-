@@ -1,31 +1,248 @@
 {
   "schema": "static-git-atlas/delta-v1",
-  "from_captured_at": "2026-11-27T17:27:13+00:00",
-  "to_captured_at": "2026-11-28T16:10:13+00:00",
-  "added_repositories": [],
+  "from_captured_at": "2026-11-28T16:10:13+00:00",
+  "to_captured_at": "2026-11-29T16:14:42+00:00",
+  "added_repositories": [
+    "AfterLife"
+  ],
   "removed_repositories": [],
-  "added_branches": [],
+  "added_branches": [
+    {
+      "repository": "AfterLife",
+      "branch": "experiment/afterlife-001",
+      "sha": "e7ba275390629feda7affda3b2f3b075046ba496"
+    },
+    {
+      "repository": "AfterLife",
+      "branch": "main",
+      "sha": "984e94ceff1463aae831fa38ea824be3d560cfaf"
+    },
+    {
+      "repository": "GRAFT",
+      "branch": "experiment/orchard-001-traveling-encounter",
+      "sha": "9cce7c060ea599d738a403ce5bdeea0b3731d266"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-001",
+      "sha": "9cae3d18c8f7e749e0c316757be64bb987d4e6d6"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-001",
+      "sha": "67a0f2d972ca68666bf0c655844fae7ff9d299f3"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-002",
+      "sha": "8034d563fe943d1e113eb485e6b837686e897c3a"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-002b",
+      "sha": "54464617d38bcccd5a27d1e373ba6b7938752a93"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-002c",
+      "sha": "9d30224a9c00804e4b41b4be01edf59597b240da"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-002d",
+      "sha": "3bbe987e7b9f4e69a32d6d25874e371898f1da2a"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-field-atlas-002e",
+      "sha": "be92cbaf95397f5c9a0dd5baf01aad7f968c8a48"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "branch": "incubator/fourfold-gold-veins-001",
+      "sha": "59e3a5b652cea579bb4fd753e423222635531025"
+    },
+    {
+      "repository": "MOTIF",
+      "branch": "navigation/gold-vein-001-branch-garden",
+      "sha": "d2abb6966f58510df566fa4ea131ac0957c2a426"
+    },
+    {
+      "repository": "planZ",
+      "branch": "experiment/hearth-001-circulation",
+      "sha": "2aae4395d3299b25a2574c8914d9da5f9cf6029a"
+    },
+    {
+      "repository": "planZ",
+      "branch": "experiment/hearth-002-empty-chair",
+      "sha": "072fe4166e155f1aaecc14acc25962d374de4c4d"
+    },
+    {
+      "repository": "static-live",
+      "branch": "experiment/field-kit-001",
+      "sha": "55fea664de4761a86d501375846bf8980aaef60e"
+    },
+    {
+      "repository": "static-live",
+      "branch": "experiment/field-kit-002",
+      "sha": "daf88b5658e6cd346dfcdef63222ec4d48affb08"
+    },
+    {
+      "repository": "trust",
+      "branch": "build/maddlib-constitution-001",
+      "sha": "09945d887d7e5c493d050f97f1655fc06fe8c5b7"
+    }
+  ],
   "removed_branches": [],
   "moved_branch_heads": [
     {
       "repository": "HUMKIN",
       "branch": "main",
-      "from_sha": "b436289c9809e716b4857fe405d4ae0e7d0773b6",
-      "to_sha": "3f244e53341b7efc7fcf7bd28cd2b6eda3a90e5c"
+      "from_sha": "3f244e53341b7efc7fcf7bd28cd2b6eda3a90e5c",
+      "to_sha": "6e65eea89e0cc76cc7e4d963b1744910fcc36db3"
     },
     {
       "repository": "JAR-VIS",
       "branch": "main",
-      "from_sha": "0e958aac27edd05eb408fa1e8a29c97f5b210f24",
-      "to_sha": "5133ad97029d28f4710c1935832f3cf66918effa"
+      "from_sha": "5133ad97029d28f4710c1935832f3cf66918effa",
+      "to_sha": "42624cbdd84c5358545916e3d8be195a5e9216a3"
     },
     {
       "repository": "What-is-the-static-collective-",
       "branch": "main",
-      "from_sha": "d32d2b22e9628d392a51eb9e968aab5ce774ec0c",
-      "to_sha": "f1bd4aecd41c0b1f2669988fc1f96b193eb41188"
+      "from_sha": "f1bd4aecd41c0b1f2669988fc1f96b193eb41188",
+      "to_sha": "f1b8758e717d85f2d8874dbd4cd8d20924f17ede"
     }
   ],
-  "opened_prs": [],
+  "opened_prs": [
+    {
+      "repository": "AfterLife",
+      "number": 1,
+      "title": "AFTERLIFE 001 — read-only forward compatibility inspector and Mojave specimen",
+      "url": "https://github.com/the-static-collective/AfterLife/pull/1",
+      "head_branch": "experiment/afterlife-001",
+      "base_branch": "main"
+    },
+    {
+      "repository": "GRAFT",
+      "number": 36,
+      "title": "ORCHARD 001–005 — Traveling Encounter / First Blossom / Wandering Bee / Synesthesia / Sensory Nursery",
+      "url": "https://github.com/the-static-collective/GRAFT/pull/36",
+      "head_branch": "experiment/orchard-001-traveling-encounter",
+      "base_branch": "main"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 63,
+      "title": "FOURFOLD-001 — seek, share, serve, sell",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/63",
+      "head_branch": "incubator/fourfold-001",
+      "base_branch": "main"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 64,
+      "title": "FOURFOLD FIELD ATLAS 001 — living opportunity register + PALIMPSEST reference specimen",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/64",
+      "head_branch": "incubator/fourfold-field-atlas-001",
+      "base_branch": "incubator/fourfold-001"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 65,
+      "title": "FIELD ATLAS-002 — bounded capability excavation and cross-field instruments",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/65",
+      "head_branch": "incubator/fourfold-field-atlas-002",
+      "base_branch": "incubator/fourfold-field-atlas-001"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 66,
+      "title": "FIELD ATLAS-002B — second 24-repository capability excavation",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/66",
+      "head_branch": "incubator/fourfold-field-atlas-002b",
+      "base_branch": "incubator/fourfold-field-atlas-002"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 67,
+      "title": "FIELD ATLAS-002C — older organs and independent working branches",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/67",
+      "head_branch": "incubator/fourfold-field-atlas-002c",
+      "base_branch": "incubator/fourfold-field-atlas-002b"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 68,
+      "title": "FIELD ATLAS-002D — fourth repository excavation and institutional publishing",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/68",
+      "head_branch": "incubator/fourfold-field-atlas-002d",
+      "base_branch": "incubator/fourfold-field-atlas-002c"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 69,
+      "title": "FIELD ATLAS-002E — complete repository census and reusable capability inventory",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/69",
+      "head_branch": "incubator/fourfold-field-atlas-002e",
+      "base_branch": "incubator/fourfold-field-atlas-002d"
+    },
+    {
+      "repository": "Jubilee-treasury",
+      "number": 70,
+      "title": "GOLD VEINS 001 — branch-native capability recovery across ten divisions",
+      "url": "https://github.com/the-static-collective/Jubilee-treasury/pull/70",
+      "head_branch": "incubator/fourfold-gold-veins-001",
+      "base_branch": "incubator/fourfold-field-atlas-002e"
+    },
+    {
+      "repository": "MOTIF",
+      "number": 333,
+      "title": "BRANCH GARDEN 001 — recover native RING and navigate 338 MOTIF refs",
+      "url": "https://github.com/the-static-collective/MOTIF/pull/333",
+      "head_branch": "navigation/gold-vein-001-branch-garden",
+      "base_branch": "experiment/cartridge-ring-003-hypergraph-affordance-router"
+    },
+    {
+      "repository": "planZ",
+      "number": 50,
+      "title": "HEARTH 001 — first community circulation field rehearsal",
+      "url": "https://github.com/the-static-collective/planZ/pull/50",
+      "head_branch": "experiment/hearth-001-circulation",
+      "base_branch": "experiment/caravan-genesis-node-alive-007"
+    },
+    {
+      "repository": "planZ",
+      "number": 51,
+      "title": "HEARTH 002 — The Empty Chair: cold continuation without inherited authority",
+      "url": "https://github.com/the-static-collective/planZ/pull/51",
+      "head_branch": "experiment/hearth-002-empty-chair",
+      "base_branch": "experiment/hearth-001-circulation"
+    },
+    {
+      "repository": "static-live",
+      "number": 44,
+      "title": "FIELD KIT 001 — pinned portable installer, launcher and media handoff",
+      "url": "https://github.com/the-static-collective/static-live/pull/44",
+      "head_branch": "experiment/field-kit-001",
+      "base_branch": "main"
+    },
+    {
+      "repository": "static-live",
+      "number": 45,
+      "title": "FIELD KIT 002 — converge portable media instruments + local operator desk",
+      "url": "https://github.com/the-static-collective/static-live/pull/45",
+      "head_branch": "experiment/field-kit-002",
+      "base_branch": "experiment/field-kit-001"
+    },
+    {
+      "repository": "trust",
+      "number": 2,
+      "title": "MADDlib — Constitution through SYNAXIS × PORTICO 027",
+      "url": "https://github.com/the-static-collective/trust/pull/2",
+      "head_branch": "build/maddlib-constitution-001",
+      "base_branch": "main"
+    }
+  ],
   "left_open_prs": []
 }

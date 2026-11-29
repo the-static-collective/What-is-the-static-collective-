@@ -51,12 +51,14 @@ Default: `main` · other refs: 18 · open PRs: 2
 
 [Repository](https://github.com/the-static-collective/static-live) · [Branches](https://github.com/the-static-collective/static-live/branches) · [Pull requests](https://github.com/the-static-collective/static-live/pulls)
 
-Default: `main` · other refs: 29 · open PRs: 14
+Default: `main` · other refs: 31 · open PRs: 16
 
 ### Open pull requests
 
 | PR | Candidate title | Source → target | Updated (UTC) |
 | --- | --- | --- | --- |
+| [#45](https://github.com/the-static-collective/static-live/pull/45) | FIELD KIT 002 — converge portable media instruments + local operator desk | `experiment/field-kit-002` → `experiment/field-kit-001` | 2026-11-29 |
+| [#44](https://github.com/the-static-collective/static-live/pull/44) | FIELD KIT 001 — pinned portable installer, launcher and media handoff | `experiment/field-kit-001` → `main` | 2026-11-29 |
 | [#43](https://github.com/the-static-collective/static-live/pull/43) | CHURCH COMMONS 005 — two-laptop SSH field kit for independently hosted signed lyrics | `experiment/church-commons-005-two-laptop-field-kit` → `experiment/church-commons-004-ghot-external-adapter` | 2026-10-18 |
 | [#42](https://github.com/the-static-collective/static-live/pull/42) | CHURCH COMMONS 004 — execute leased public Hymnal status as actual GHoT capability | `experiment/church-commons-004-ghot-external-adapter` → `experiment/church-commons-003-signed-withdrawal-leases` | 2026-10-18 |
 | [#41](https://github.com/the-static-collective/static-live/pull/41) | CHURCH COMMONS 003 — church-owned withdrawal and short-lived signed publication leases | `experiment/church-commons-003-signed-withdrawal-leases` → `experiment/church-commons-002-verified-failover` | 2026-10-18 |
@@ -86,6 +88,8 @@ Default: `main` · other refs: 29 · open PRs: 14
 | [experiment/church-commons-003-signed-withdrawal-leases](https://github.com/the-static-collective/static-live/tree/experiment/church-commons-003-signed-withdrawal-leases) | [76b526d352](https://github.com/the-static-collective/static-live/commit/76b526d352624145a1e284109b2877de600b6d06) | [open PR #41](https://github.com/the-static-collective/static-live/pull/41) |
 | [experiment/church-commons-004-ghot-external-adapter](https://github.com/the-static-collective/static-live/tree/experiment/church-commons-004-ghot-external-adapter) | [6472ffed4f](https://github.com/the-static-collective/static-live/commit/6472ffed4f5dd30b6ac5d6c425202167828d1b89) | [open PR #42](https://github.com/the-static-collective/static-live/pull/42) |
 | [experiment/church-commons-005-two-laptop-field-kit](https://github.com/the-static-collective/static-live/tree/experiment/church-commons-005-two-laptop-field-kit) | [d9dc4d94ee](https://github.com/the-static-collective/static-live/commit/d9dc4d94ee5aac4c2262a52c51caf322069ba92a) | [open PR #43](https://github.com/the-static-collective/static-live/pull/43) |
+| [experiment/field-kit-001](https://github.com/the-static-collective/static-live/tree/experiment/field-kit-001) | [55fea664de](https://github.com/the-static-collective/static-live/commit/55fea664de4761a86d501375846bf8980aaef60e) | [open PR #44](https://github.com/the-static-collective/static-live/pull/44) |
+| [experiment/field-kit-002](https://github.com/the-static-collective/static-live/tree/experiment/field-kit-002) | [daf88b5658](https://github.com/the-static-collective/static-live/commit/daf88b5658e6cd346dfcdef63222ec4d48affb08) | [open PR #45](https://github.com/the-static-collective/static-live/pull/45) |
 | [experiment/kinship-jubilee-neighbor-door-006](https://github.com/the-static-collective/static-live/tree/experiment/kinship-jubilee-neighbor-door-006) | [3784e39268](https://github.com/the-static-collective/static-live/commit/3784e39268e3294d87dbcf646f85b8c2b7f0c99a) | [open PR #31](https://github.com/the-static-collective/static-live/pull/31) |
 | [experiment/kinship-living-gifts-007](https://github.com/the-static-collective/static-live/tree/experiment/kinship-living-gifts-007) | [66fed5728d](https://github.com/the-static-collective/static-live/commit/66fed5728d6ba60f3ebf86abeb5c7b8c25ae1ff7) | [open PR #33](https://github.com/the-static-collective/static-live/pull/33) |
 | [experiment/living-hymnal-001-church-adapters](https://github.com/the-static-collective/static-live/tree/experiment/living-hymnal-001-church-adapters) | [a45e85e36e](https://github.com/the-static-collective/static-live/commit/a45e85e36e334293f43667a829eb4576750676e3) | [open PR #38](https://github.com/the-static-collective/static-live/pull/38) |
