@@ -1,38 +1,13 @@
-name: Refresh public Git atlas
-
+name: refresh-git-atlas (retired from Actions)
+# 2026-12-18: Retired after GitHub Actions acceptable-use review.
+# Previous implementation remains in Git history at blob 940bcb8c75682ea85e20a1852742cac93f327310.
+# Operational automation must run on appropriate separately hosted infrastructure.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 7 * * *"
-
-permissions:
-  contents: write
-
-concurrency:
-  group: public-git-atlas
-  cancel-in-progress: false
-
+permissions: {}
 jobs:
-  refresh:
+  retired:
+    if: ${{ false }}
     runs-on: ubuntu-latest
-    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Fetch and render the public atlas
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/refresh_git_atlas.py
-      - name: Commit topology changes only
-        run: |
-          if git diff --quiet -- atlas/generated; then
-            echo "No public Git topology changes"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add atlas/generated
-          git commit -m "atlas: refresh public Git topology"
-          git push
+      - run: echo 'Retired; no operational automation runs here.'
