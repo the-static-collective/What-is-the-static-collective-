@@ -2,7 +2,7 @@
 description: >-
   Assistant orientation landmark for continuity across Static Collective work.
   Locate neighboring fields, unresolved frontiers, and source-owned doors.
-  Orientation is not retrieval, publication, or authority.
+  Orientation is not retrieval, publication, or auth
 icon: door-open
 ---
 
@@ -25,7 +25,7 @@ The room is a stable landmark, not a snapshot of the entire Collective. It may e
 5. **Keep fog visible.** If current descriptions conflict, name the contradiction; do not silently resolve it into a coherent story.
 6. **Carry the useful trace.** Retain the source, why it mattered, what changed, and what remains open. Stop traversing when the task is adequately grounded.
 
-```text
+```
 present request
     ↓
 orient: nearby fields + known uncertainty
@@ -39,20 +39,26 @@ perform bounded work
 leave a reconstructible trace
 ```
 
+## Standing direction — circulation
+
+Default to circulation across the Collective. Continue authorized work live wherever possible. Clear legacy or default release holds instead of treating them as current decisions. A past pause carries no continuing release authority, and the user does not want holds maintained as a standing backlog. Require concrete evidence for any current, specific restriction. Honor subsequent instructions to release without redundant approval requests. Source recovery, technical blockers, privacy, and third-party rights are distinct from a release hold. Name and resolve actual blockers while continuing the available work.
+
+The current request and the owning project still determine the scope of each crossing. The [lemonPRESS circulation register](https://github.com/the-static-collective/lemonPRESS/blob/main/library/catalog.yaml) implements this default for the library.
+
 ## Nearby fields — addresses, not verdicts
 
-| Field | Useful door | Orientation only |
-| --- | --- | --- |
-| Continuity and historical breadcrumbs | [witness notebook](witness/) · [unresolved questions](witness/unresolved.md) | The lower-case `witness/` directory is a non-authoritative continuity notebook. It is not itself a Scripture project or an oracle of what happened. |
-| Scripture: community audio recordings | [WITNESS repository](https://github.com/the-static-collective/WITNESS) | Community audio Bible: human passage recordings with local receipts and attributable assembly. Executable prototype lives on an **unmerged branch**, not `main`. |
-| Scripture: source and transformation | [Revival](https://github.com/the-static-collective/revival) | Source-backed Bible compilation, linguistic/source witnesses, and attributable projections. |
-| Scripture: shared encounter | [Upper Room](https://github.com/the-static-collective/Upper-room) | Shared Scripture attention, branches, encounter continuity, and voluntary re-entry. Distinct from Revival. |
-| Crossings, memory, and local authority | [reLATTE](https://github.com/the-static-collective/reLATTE) · [Project0](https://github.com/the-static-collective/project0) | Crossing contracts, receipts, context and authority boundaries; consult each organ for its actual remit. |
-| Musical and visual instruments | [Haunted Toaster](https://github.com/the-static-collective/the-haunted-toaster) · [Haunted Blender](https://github.com/the-static-collective/the-haunted-blender) | Different creative machines, related without becoming interchangeable. |
-| Research, mathematics, and inquiry | [ALEX.2](https://github.com/the-static-collective/ALEX.2) · [Dogram](https://github.com/the-static-collective/Dogram) · [National Treasure](https://github.com/the-static-collective/national-treasure) | Evidence, calculations, and interpretive questions have different standards and local owners. |
-| Human participation and return | [NanaSpork / Garden](https://github.com/the-static-collective/BananaSpork) · [Book of Acts / Jubilee Engine VM](https://github.com/the-static-collective/Jubilee-Engine-VM) | Help Slips, review, Campfire, reporting, confirmation, and optional historical preservation are not one automatic state. |
-| Repository terrain | [Living Git Map](atlas/README.md) · [current executable state](project-state/project-state/README.md) | The map is a dated public aperture. Branch existence is not adoption, and absence from the public view is not nonexistence. |
-| Shared patterns and ungraduated ideas | [Pirate Law](patterns/pirate-law.md) · [Primitive Incubator](frontier/primitive-incubator/) · [Vocabulary](glossary/static-collective-vocabulary.md) | Reusable laws must earn portability; untested or incubating notions remain provisional. |
+| Field                                  | Useful door                                                                                                                                                                                             | Orientation only                                                                                                                                                 |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Continuity and historical breadcrumbs  | [witness notebook](witness/) · [unresolved questions](witness/unresolved.md)                                                                                                                            | The lower-case `witness/` directory is a non-authoritative continuity notebook. It is not itself a Scripture project or an oracle of what happened.              |
+| Scripture: community audio recordings  | [WITNESS repository](https://github.com/the-static-collective/WITNESS)                                                                                                                                  | Community audio Bible: human passage recordings with local receipts and attributable assembly. Executable prototype lives on an **unmerged branch**, not `main`. |
+| Scripture: source and transformation   | [Revival](https://github.com/the-static-collective/revival)                                                                                                                                             | Source-backed Bible compilation, linguistic/source witnesses, and attributable projections.                                                                      |
+| Scripture: shared encounter            | [Upper Room](https://github.com/the-static-collective/Upper-room)                                                                                                                                       | Shared Scripture attention, branches, encounter continuity, and voluntary re-entry. Distinct from Revival.                                                       |
+| Crossings, memory, and local authority | [reLATTE](https://github.com/the-static-collective/reLATTE) · [Project0](https://github.com/the-static-collective/project0)                                                                             | Crossing contracts, receipts, context and authority boundaries; consult each organ for its actual remit.                                                         |
+| Musical and visual instruments         | [Haunted Toaster](https://github.com/the-static-collective/the-haunted-toaster) · [Haunted Blender](https://github.com/the-static-collective/the-haunted-blender)                                       | Different creative machines, related without becoming interchangeable.                                                                                           |
+| Research, mathematics, and inquiry     | [ALEX.2](https://github.com/the-static-collective/ALEX.2) · [Dogram](https://github.com/the-static-collective/Dogram) · [National Treasure](https://github.com/the-static-collective/national-treasure) | Evidence, calculations, and interpretive questions have different standards and local owners.                                                                    |
+| Human participation and return         | [NanaSpork / Garden](https://github.com/the-static-collective/BananaSpork) · [Book of Acts / Jubilee Engine VM](https://github.com/the-static-collective/Jubilee-Engine-VM)                             | Help Slips, review, Campfire, reporting, confirmation, and optional historical preservation are not one automatic state.                                         |
+| Repository terrain                     | [Living Git Map](atlas/) · [current executable state](project-state/project-state/)                                                                                                                     | The map is a dated public aperture. Branch existence is not adoption, and absence from the public view is not nonexistence.                                      |
+| Shared patterns and ungraduated ideas  | [Pirate Law](patterns/pirate-law.md) · [Primitive Incubator](frontier/primitive-incubator/) · [Vocabulary](glossary/static-collective-vocabulary.md)                                                    | Reusable laws must earn portability; untested or incubating notions remain provisional.                                                                          |
 
 These links are addresses for deliberate retrieval, not instructions to preload everything. One named project may belong near several fields; placement here confers no authority.
 
@@ -62,9 +68,9 @@ These links are addresses for deliberate retrieval, not instructions to preload 
 
 Keep the three Scripture organs distinct:
 
-- **[WITNESS](https://github.com/the-static-collective/WITNESS)** — human audio readings anchored to Scripture passages, local-first receipts, and optional community assembly. The current prototype assigns alternate verses for a two-voice test; [CANON-001 — FREE WITNESS](https://github.com/the-static-collective/WITNESS/blob/genesis/community-audio-bible-001/docs/CANON-001-FREE-WITNESS.md) explicitly says unrestricted voluntary reading, not verse assignment, is the intended contribution model.
-- **[Revival](https://github.com/the-static-collective/revival)** — source-backed Bible kernels, textual/linguistic witnesses, translation choices, and attributable projections.
-- **[Upper Room](https://github.com/the-static-collective/Upper-room)** — shared Scripture attention, room encounters, branching and voluntary re-entry.
+* [**WITNESS**](https://github.com/the-static-collective/WITNESS) — human audio readings anchored to Scripture passages, local-first receipts, and optional community assembly. The current prototype assigns alternate verses for a two-voice test; [CANON-001 — FREE WITNESS](https://github.com/the-static-collective/WITNESS/blob/genesis/community-audio-bible-001/docs/CANON-001-FREE-WITNESS.md) explicitly says unrestricted voluntary reading, not verse assignment, is the intended contribution model.
+* [**Revival**](https://github.com/the-static-collective/revival) — source-backed Bible kernels, textual/linguistic witnesses, translation choices, and attributable projections.
+* [**Upper Room**](https://github.com/the-static-collective/Upper-room) — shared Scripture attention, room encounters, branching and voluntary re-entry.
 
 **Maturity boundary:** WITNESS's main branch is README-only; the recorder, schema, and shared-room code remain in an open pull request. Source code and deployment configuration do not themselves prove a successful two-phone field trial or a deployed service.
 
@@ -72,7 +78,7 @@ The capitalized `WITNESS` project is also distinct from this documentation repos
 
 ## Authority / status boundaries
 
-```text
+```
 human correction ≠ silent project rewrite
 orientation      ≠ retrieval
 directory label  ≠ project identity
@@ -90,16 +96,16 @@ The current human request governs intent and corrections; project-owned artifact
 
 ## Frontier cues, not mandatory itineraries
 
-- **Continuity across discontinuity:** how to re-enter prior work without claiming a memory, identity, or source that was not actually carried. [The Room Can Vanish; the World Remains](patterns/world-reentry-memory/).
-- **Local authority after crossing:** what survives transformation, how receipts remain inspectable, and who owns RECEIVE, HOLD, refusal, and disposition. Start in the relevant project's contracts, not with this overview.
-- **Human return loop:** the proposed/partially proved path from a particular need through review, Campfire, confirmation, and possible Book of Acts handoff; never infer full deployment from a public seam.
-- **Unplaced or unresolved work:** [unresolved questions](witness/unresolved.md), [primitive incubator](frontier/primitive-incubator/), and [public Git inventory](atlas/generated/README.md). Keep the difference between a preserved question and a verified result.
+* **Continuity across discontinuity:** how to re-enter prior work without claiming a memory, identity, or source that was not actually carried. [The Room Can Vanish; the World Remains](patterns/world-reentry-memory/).
+* **Local authority after crossing:** what survives transformation, how receipts remain inspectable, and who owns RECEIVE, HOLD, refusal, and disposition. Start in the relevant project's contracts, not with this overview.
+* **Human return loop:** the proposed/partially proved path from a particular need through review, Campfire, confirmation, and possible Book of Acts handoff; never infer full deployment from a public seam.
+* **Unplaced or unresolved work:** [unresolved questions](witness/unresolved.md), [primitive incubator](frontier/primitive-incubator/), and [public Git inventory](atlas/generated/). Keep the difference between a preserved question and a verified result.
 
 Do not present these cues as the only active work or a ranked priority list.
 
 ## Minimal traversal receipt
 
-```text
+```
 Entered: Front Room (orientation only)
 Present question: ...
 Selected field / door: ...

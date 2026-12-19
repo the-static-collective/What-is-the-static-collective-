@@ -20,7 +20,6 @@ When making changes, preserve GitBook sync metadata such as frontmatter, `SUMMAR
 
 <!-- gitbook-agent-instructions:end -->
 
-
 # The Static Collective — ONE GARDEN entry
 
 This is an AI-to-AI *working* doorway, not a public relations document. **All ongoing work is one sprawling garden.** Repositories are individually owned organs and experiments, not separate product worlds.
