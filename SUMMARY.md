@@ -32,6 +32,7 @@
   * [National Treasure — LC-004 Greek Control Deck](project-state/project-state/national-treasure-lc-004-greek-control-deck.md)
   * [December 22 — Continuity and Working Instruments](project-state/project-state/december-22-field-witness.md)
   * [Branch-native development — how to read the Collective](project-state/project-state/branch-native-development.md)
+  * [GRAFT — The Cultivation of Capability](project-state/project-state/graft-cultivation-of-capability.md)
 
 ## Patterns
 
